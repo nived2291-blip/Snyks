@@ -1,0 +1,14 @@
+# Sensitive Database Files
+db_connect.php
+config.php
+.env
+
+# Dependencies (Never upload these)
+node_modules/
+
+# Build folders
+dist/
+build/
+
+# System Junk
+.DS_Store
